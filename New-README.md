@@ -30,7 +30,7 @@ There are three editions of Commento:
 
  - **Commento Community Edition** (CE) is open source software that's freely available under the MIT Expat license.
  - **Commento Enterprise Edition** (EE) includes extra features geared towards organizations. If you're interested in this, [contact me](mailto:c.adhityaa@gmail.com).
- - [**Commento Hosted**](https://commento.io) is a service version of Commento if you want to embed Commento without running servers.  This is currently in private beta and you can add yourself to the waiting list [here](https://commento.io).
+ - [**Commento Hosted**](https://commento.io) is a service version of Commento if you want to embed Commento without running servers.  This is currently in private beta and you can [add yourself to the waiting list here](https://commento.io).
 
 ### Getting Started
 
